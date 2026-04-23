@@ -1,0 +1,16 @@
+.{
+    .name = .phototime,
+    .version = "0.1.0",
+    .fingerprint = 0xad5bb86b0e49debc,
+    .dependencies = .{
+        .httpz = .{
+            .url = "git+https://github.com/karlseguin/http.zig?ref=zig-0.15#1a4d53b95bc4ac6c84cbc081727428de40c8c635",
+            .hash = "httpz-0.0.0-PNVzrNVOBwDlxyffzwONpI9j9dYqKWXxopU1ZCLt4C09",
+        },
+        .zqlite = .{
+            .url = "git+https://github.com/karlseguin/zqlite.zig?ref=zig-0.15.2#05a88d6758753e1c63fdd45b211dde2057094b0c",
+            .hash = "zqlite-0.0.1-RWLaYz6bmAAT7E_jxopXf-j5Ea8VQldnxsd6TU8sa0Bb",
+        },
+    },
+    .paths = .{""},
+}
